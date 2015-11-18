@@ -1,6 +1,6 @@
 Welcome to the gateway_implementation_demo wiki!
 
-The demo page is [here](http://104.197.206.174:8082)
+The demo page is [here](http://104.197.206.174:8082).
 
 This is the interaction it models:
 
